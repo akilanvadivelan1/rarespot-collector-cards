@@ -24,7 +24,7 @@ export function SignupForm() {
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0 }}
-            className="panel relative border-l-2 border-l-crimson p-5"
+            className="panel relative rounded-2xl border-l-2 border-l-crimson p-5"
           >
             <p className="label">Plate issued</p>
             <p className="mono mt-2 text-2xl font-bold text-crimson sm:text-3xl">SPOTTER #{pad(result.queue)} // VERIFIED</p>
@@ -44,7 +44,7 @@ export function SignupForm() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="panel p-3 sm:p-4"
+            className="panel rounded-2xl bg-carbon/85 p-3 backdrop-blur sm:p-4"
           >
             <div className="grid gap-3 sm:grid-cols-2">
               <div className="sm:col-span-2">

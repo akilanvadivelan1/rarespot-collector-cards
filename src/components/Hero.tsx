@@ -18,8 +18,8 @@ export function Hero({ webgl }: { webgl: boolean }) {
             LIMITED FIRST EDITION · 10,000 PACKS ONLY
           </p>
           <h1 className="display mt-6 text-[clamp(2.3rem,5.6vw,5rem)]">
-            <span className="text-chrome block">Spot the Spec.</span>
-            <span className="text-red block">Own the Drive.</span>
+            <span className="text-chrome block">On the street,</span>
+            <span className="text-red block">into your pocket.</span>
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-slate2 sm:text-lg">
             Real performance cars. Verified factory specs. Pocket-sized stat battles on 350 GSM FSC-certified holographic stock.

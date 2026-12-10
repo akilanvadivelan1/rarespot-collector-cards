@@ -38,10 +38,9 @@ function Pack() {
           <div className="absolute inset-y-0 left-0 w-3 bg-white/5" aria-hidden />
           <div className="absolute inset-x-0 top-[38%] h-12 -skew-y-6 bg-crimson" aria-hidden />
           <p className="mono z-10 text-[9px] tracking-[0.25em] text-slate2">SET 01 // GENESIS</p>
-          <Logo className="z-10 h-20 w-20" />
+          <Logo className="z-10 h-auto !w-full max-w-[9.5rem] drop-shadow-[0_6px_10px_rgba(0,0,0,.7)]" />
           <div className="z-10 text-center">
-            <p className="text-lg font-extrabold leading-none">RARESPOT</p>
-            <p className="mono mt-1 text-[9px] tracking-widest text-slate2">8 FOIL CARDS · $5.99</p>
+            <p className="mono text-[9px] tracking-widest text-slate2">8 FOIL CARDS · $5.99</p>
           </div>
         </div>
       </div>

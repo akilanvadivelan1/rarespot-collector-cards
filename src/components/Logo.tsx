@@ -1,3 +1,12 @@
-export function Logo({ className = 'h-9 w-9' }: { className?: string }) {
-  return <img src={`${import.meta.env.BASE_URL}rarespot-logo.png`} alt="RareSpot" className={`${className} object-contain`} width={36} height={36} />
+// Logo artwork is 560x400 (7:5). Pass a height class and the width follows.
+export function Logo({ className = 'h-10' }: { className?: string }) {
+  return (
+    <img
+      src={`${import.meta.env.BASE_URL}rarespot-logo.svg`}
+      alt="RareSpot Collector Cards"
+      className={`${className} w-auto object-contain`}
+      width={56}
+      height={40}
+    />
+  )
 }

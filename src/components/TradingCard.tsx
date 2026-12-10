@@ -60,7 +60,7 @@ export function TradingCard({ card }: { card: CardData }) {
                     <p className="mono text-[10px] tracking-widest text-slate2">{card.code} // {card.genre.toUpperCase()}</p>
                     <h3 className="mt-1 text-[15px] font-extrabold leading-tight">{card.name}</h3>
                   </div>
-                  <Logo className="h-7 w-7 shrink-0" />
+                  <Logo className="h-7 shrink-0" />
                 </div>
                 <div className="grid-ticks relative mt-2 flex-1 border border-hair bg-obsidian">
                   <div className="absolute inset-x-0 top-1/2 h-px bg-crimson/40" aria-hidden />
@@ -100,7 +100,7 @@ export function TradingCard({ card }: { card: CardData }) {
               <div className="flex h-full flex-col border border-hair p-2.5">
                 <div className="flex items-center justify-between">
                   <p className="label !text-crimson">Factory spec sheet</p>
-                  <Logo className="h-6 w-6" />
+                  <Logo className="h-6" />
                 </div>
                 <h3 className="mt-1 text-sm font-extrabold leading-tight">{card.name}</h3>
                 <dl className="mono mt-2 flex-1 divide-y divide-hair border-y border-hair text-[11px]">

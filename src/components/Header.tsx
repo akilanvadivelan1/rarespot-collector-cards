@@ -20,7 +20,7 @@ export function Header() {
       </a>
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href="#top" className="flex items-center gap-3" aria-label="RareSpot home">
-          <Logo />
+          <Logo className="h-11" />
           <span className="mono hidden items-center gap-2 border border-hair bg-carbon px-2 py-1 text-[11px] tracking-widest text-slate2 sm:inline-flex">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-crimson" aria-hidden />
             SET 01 // GENESIS

@@ -60,7 +60,7 @@ export function TradingCard({ card }: { card: CardData }) {
                     <p className="mono text-[10px] tracking-widest text-slate2">{card.code} // {card.genre.toUpperCase()}</p>
                     <h3 className="mt-1 text-[15px] font-extrabold leading-tight">{card.name}</h3>
                   </div>
-                  <Logo className="h-7 shrink-0" />
+                  <Logo className="h-9 shrink-0" />
                 </div>
                 <div className="grid-ticks relative mt-2 flex-1 border border-hair bg-obsidian">
                   <div className="absolute inset-x-0 top-1/2 h-px bg-crimson/40" aria-hidden />

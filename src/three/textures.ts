@@ -373,6 +373,14 @@ function loadImage(src: string) {
   })
 }
 
+function imageTexture(img: HTMLImageElement) {
+  const t = new THREE.Texture(img)
+  t.colorSpace = THREE.SRGBColorSpace
+  t.anisotropy = 8
+  t.needsUpdate = true
+  return t
+}
+
 function toTexture(cv: HTMLCanvasElement) {
   const t = new THREE.CanvasTexture(cv)
   t.colorSpace = THREE.SRGBColorSpace
@@ -389,9 +397,16 @@ export async function buildTextures(): Promise<Textures> {
     document.fonts.load('500 30px "JetBrains Mono"'),
   ]).catch(() => undefined)
   const logo = await loadImage(`${import.meta.env.BASE_URL}rarespot-logo.png`)
+  // The three preview cards use the official card artwork. Drawn versions are the fallback if an image fails.
+  const art = (path: string, draw: () => HTMLCanvasElement) =>
+    loadImage(path).then(imageTexture, () => toTexture(draw()))
+  const [fronts, backs] = await Promise.all([
+    Promise.all(CARDS.map((c) => art(c.front, () => drawFront(c, logo)))),
+    Promise.all(CARDS.map((c) => art(c.back, () => drawBack(c, logo)))),
+  ])
   return {
-    fronts: CARDS.map((c) => toTexture(drawFront(c, logo))),
-    backs: CARDS.map((c) => toTexture(drawBack(c, logo))),
+    fronts,
+    backs,
     tier: {
       base: toTexture(drawTierBack('base', logo)),
       spec: toTexture(drawTierBack('spec', logo)),

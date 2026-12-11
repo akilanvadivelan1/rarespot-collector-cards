@@ -10,6 +10,7 @@ Install with `npm install`, then start the local site with `npm run dev`.
 - Card and pack artwork is drawn on 2D canvases in `src/three/textures.ts` (logo, specs, serial stamps) and used as textures with a holographic foil material.
 - Pinned step sections (`src/components/StepScenes.tsx`) advance one step per screen of scrolling.
 - If WebGL is unavailable, the page falls back to the CSS card components.
+- Card artwork: web versions in `src/assets/cards/*.webp` (imported so file names are content-hashed), full-size originals in `design/cards/`.
 - The logo is `public/rarespot-logo.png`, cropped from the original `public/rarespot-logo.jpg`.
 - Waitlist entries are stored in the visitor's browser (localStorage) only.
 
